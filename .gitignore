@@ -73,7 +73,6 @@ composer.phar
 # You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file
 # composer.lock
 
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -104,3 +103,5 @@ $RECYCLE.BIN/
 *.lnk
 .phpunit.result.cache
 .DS_Store
+config.bat
+node_modules
